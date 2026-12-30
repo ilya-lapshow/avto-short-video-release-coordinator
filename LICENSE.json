@@ -1,7 +1,7 @@
 {
   "id": "AS45-6B2D7AE2107740242158",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Координатор выпуска вертикальных роликов",
   "agent": "avto-short-video-release-coordinator",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "100baf32a4723f0ae2dbb788534f2658ca21c1999e8594bd96cf72579c473a2c"
+  "licensee": "public",
+  "terms_sha256": "89723f061f015dfd5d480f36294a40f44da0701c6181b9c27784a5da2f282e66",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

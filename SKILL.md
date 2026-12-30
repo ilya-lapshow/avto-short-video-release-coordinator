@@ -1,7 +1,7 @@
 ---
 name: avto-short-video-release-coordinator
 description: "Готовь версии ролика для согласованных площадок и контролируй качество размещения."
-license: "AutoStudio.io | AS45-6B2D7AE2107740242158 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-6B2D7AE2107740242158 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Координатор выпуска вертикальных роликов
 Готовь версии ролика для согласованных площадок и контролируй качество размещения.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-6B2D7AE2107740242158 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-6B2D7AE2107740242158 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
